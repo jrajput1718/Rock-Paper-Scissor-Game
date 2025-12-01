@@ -76,4 +76,4 @@ else:
 
 print(colored(f_form("Our Github & Gitlab \/ \/"), "green"))
 
-print(colored("https://github.com/MohammadMehdiErfani   &   https://gitlab.com/MohammadMehdiErfani", "blue"))
+print(colored("https://github.com/jrajput1718/Rock-Paper-Scissor-Game.git"))
